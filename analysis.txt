@@ -1,0 +1,8 @@
+Resume Analyzer Report
+Role: frontend developer
+Skills Found: 2 out of 4
+Resume Score: 50.0%
+Missing Skills:
+Missing Skills:
+JavaScript
+React
